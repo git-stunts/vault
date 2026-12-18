@@ -1,5 +1,7 @@
 # @git-stunts/vault
 
+[![GitHub stars](https://img.shields.io/github/stars/git-stunts/vault?style=social)](https://github.com/git-stunts/vault) If @git-stunts/vault is useful to you, a star on GitHub helps other people find it.
+
 [![npm version](https://img.shields.io/npm/v/@git-stunts/vault.svg)](https://www.npmjs.com/package/@git-stunts/vault)
 [![License](https://img.shields.io/npm/l/@git-stunts/vault.svg)](LICENSE)
 
